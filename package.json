@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
   "type": "module",
   "description": "Sentry issues, events, Discover, releases, alerts, crons, replays and usage as SQL tables in DuckDB.",
